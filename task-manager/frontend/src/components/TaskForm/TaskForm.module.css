@@ -1,0 +1,53 @@
+.formCard {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.formTitle {
+  color: #333;
+  font-weight: 600;
+}
+
+.requiredField::after {
+  content: " *";
+  color: #dc3545;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formControl {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.formControl:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.charCount {
+  font-size: 0.875rem;
+  text-align: right;
+  color: #6c757d;
+}
+
+.errorText {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.submitButton {
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.submitButton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}

@@ -1,0 +1,26 @@
+.spinnerContainer {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 3rem;
+  height: 3rem;
+}
+
+.spinnerText {
+  margin-top: 1rem;
+  color: #6c757d;
+}
+
+.small {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.large {
+  width: 4rem;
+  height: 4rem;
+}

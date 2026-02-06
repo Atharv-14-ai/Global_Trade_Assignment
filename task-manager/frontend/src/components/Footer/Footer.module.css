@@ -1,0 +1,13 @@
+.footer {
+  margin-top: auto;
+}
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.companyName {
+  color: var(--primary-color);
+  font-weight: bold;
+}
